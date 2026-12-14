@@ -9,8 +9,6 @@
 |---|---|
 | `dataset/` | исходные данные (`data.csv` около 1 ГБ, `meta.csv`, справочник) |
 | `analysis/` | конвейер из трёх скриптов и модуль с общей формулой |
-| `report/` | главы отчёта в markdown (`*.md`) и рисунки (`figures/`) |
-| `tools/` | сборка отчёта в `.docx` |
 
 ## Запуск
 
@@ -34,17 +32,3 @@ python analysis/model.py     # рисунки 13-21
 
 Общие для скриптов константы и помощники (`FORMULA`, порядок категорий,
 `save`, `wagg`) лежат в `analysis/_common.py`.
-
-## Отчёт
-
-```bash
-python tools/build_report.py "Отчёт_регрессионный_анализ_CRISP-DM.docx"
-```
-
-`build_report.py` собирает `.docx` из `report/*.md` в порядке имён файлов и
-подставляет рисунки из `report/figures/`. PDF экспортируется из Word.
-
-## Соглашения
-
-- `analysis/*.py` запускаются из корня проекта: пути в скриптах заданы
-  относительно корня (`analysis/...`, `dataset/...`, `report/figures/...`).
