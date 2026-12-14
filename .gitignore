@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.dsh-pyenv/
+.mplcache/
+analysis/count_hist.npy
+analysis/*.log
+dataset/data.csv
+analysis/cells.pkl
+*.docx
+*.pdf
